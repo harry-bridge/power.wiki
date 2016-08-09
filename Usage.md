@@ -120,5 +120,5 @@ The title block contains some maybe useful information some of which can be set 
 
 After all that, just run ```bin/genPaperwork.sh``` and a lovely power plan will be generated for you, here's what our one looks like
 
-
+![](https://github.com/pickleshb/power/blob/exampleEvent/output/power.png)
 
