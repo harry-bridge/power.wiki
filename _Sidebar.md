@@ -2,4 +2,4 @@
 
 [Usage](usage)
 
-[CLI Options](CLI-options)
+[CLI Options](CLI-Options)
