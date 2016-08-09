@@ -118,7 +118,9 @@ The title block contains some maybe useful information some of which can be set 
 
 # Generating your paperwork
 
-After all that, just run ```bin/genPaperwork.sh``` and a lovely power plan will be generated for you along with some network stats and some labels if you want, here's what our one looks like
+After all that, just run ```bin/genPaperwork.sh``` and a lovely power plan will be generated for you along with some network stats and some labels if you want, for more options see the [CLI Options](CLI-options)
+
+Here's what our power plan looks like:
 
 ![](https://github.com/pickleshb/power/blob/exampleEvent/output/power.png)
 
