@@ -1,5 +1,5 @@
-[Home](home)
+**[Home](home)**
 
-[Usage](usage)
+**[Usage](usage)**
 
-[CLI Options](CLI-Options)
+**[CLI Options](CLI-Options)**
