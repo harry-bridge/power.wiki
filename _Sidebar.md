@@ -1,4 +1,4 @@
-**[Home](home)**
+# **[Home](home)**
 
 **[Usage](usage)**
 
