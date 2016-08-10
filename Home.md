@@ -1,4 +1,4 @@
-# TEC PA and Power
+# Python Power Network
 
 This little set of scrips has been lovingly crafted to help in generating power network paperwork and plans. 
 
